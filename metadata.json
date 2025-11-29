@@ -1,0 +1,5 @@
+{
+  "name": "HalalGuard AI Decision Agent",
+  "description": "Automated Halal certificate expiry management system. Scans material databases, applies strict/lenient logic paths, and utilizes Gemini AI for compliance reasoning and task generation.",
+  "requestFramePermissions": []
+}
